@@ -1,0 +1,201 @@
+sku,name,category,unit_price,stock,specs
+MS-VLV-0110,1in Brass Check Valve,Valves,33.38,0,Size: 1in; Material: Brass; Pressure: 1000 WOG; Connection: NPT
+MS-VLV-0120,3/4in Stainless Steel 316 Ball Valve,Valves,71.23,125,Size: 3/4in; Material: Stainless Steel 316; Pressure: 200 PSI; Connection: NPT
+MS-VLV-0130,2in Cast Iron Globe Valve,Valves,162.52,0,Size: 2in; Material: Cast Iron; Pressure: 600 PSI; Connection: NPT
+MS-VLV-0140,1/2in Cast Iron Globe Valve,Valves,249.47,3,Size: 1/2in; Material: Cast Iron; Pressure: 200 PSI; Connection: NPT
+MS-VLV-0150,3/4in Cast Iron Globe Valve,Valves,39.14,171,Size: 3/4in; Material: Cast Iron; Pressure: 600 PSI; Connection: NPT
+MS-VLV-0160,1in Stainless Steel 316 Ball Valve,Valves,152.07,670,Size: 1in; Material: Stainless Steel 316; Pressure: 150 PSI; Connection: NPT
+MS-VLV-0170,2in Brass Ball Valve,Valves,159.26,281,Size: 2in; Material: Brass; Pressure: 150 PSI; Connection: NPT
+MS-VLV-0180,1in Cast Iron Globe Valve,Valves,37.79,7,Size: 1in; Material: Cast Iron; Pressure: 1000 WOG; Connection: NPT
+MS-VLV-0190,2in Brass Check Valve,Valves,218.03,14,Size: 2in; Material: Brass; Pressure: 600 PSI; Connection: NPT
+MS-VLV-0200,4in Ductile Iron Butterfly Valve,Valves,25.27,111,Size: 4in; Material: Ductile Iron; Pressure: 150 PSI; Connection: Wafer
+MS-VLV-0210,1/2in Brass Check Valve,Valves,193.51,0,Size: 1/2in; Material: Brass; Pressure: 150 PSI; Connection: NPT
+MS-VLV-0220,2in Stainless Steel 316 Ball Valve,Valves,68.23,0,Size: 2in; Material: Stainless Steel 316; Pressure: 1000 WOG; Connection: NPT
+MS-VLV-0230,1in Bronze Gate Valve,Valves,185.74,227,Size: 1in; Material: Bronze; Pressure: 200 PSI; Connection: NPT
+MS-VLV-0240,1in Brass Ball Valve,Valves,195.17,30,Size: 1in; Material: Brass; Pressure: 200 PSI; Connection: NPT
+MS-VLV-0250,2in Bronze Gate Valve,Valves,82.36,98,Size: 2in; Material: Bronze; Pressure: 600 PSI; Connection: NPT
+MS-VLV-0260,6in Ductile Iron Butterfly Valve,Valves,204.17,5,Size: 6in; Material: Ductile Iron; Pressure: 200 PSI; Connection: Wafer
+MS-VLV-0270,2in Ductile Iron Butterfly Valve,Valves,156.03,46,Size: 2in; Material: Ductile Iron; Pressure: 600 PSI; Connection: Wafer
+MS-VLV-0280,3/4in Brass Ball Valve,Valves,74.24,2,Size: 3/4in; Material: Brass; Pressure: 600 PSI; Connection: NPT
+MS-VLV-0290,1/2in Bronze Gate Valve,Valves,213.12,690,Size: 1/2in; Material: Bronze; Pressure: 600 PSI; Connection: NPT
+MS-VLV-0300,1/2in Stainless Steel 316 Ball Valve,Valves,21.33,112,Size: 1/2in; Material: Stainless Steel 316; Pressure: 150 PSI; Connection: NPT
+MS-FIT-0110,1/4in PVC Sch 80 Tee,Fittings,39.71,0,Size: 1/4in; Material: PVC Sch 80; Thread: NPT; Type: Tee
+MS-FIT-0120,1/2in PVC Sch 80 Reducer,Fittings,5.73,639,Size: 1/2in; Material: PVC Sch 80; Thread: NPT; Type: Reducer
+MS-FIT-0130,1in Stainless Steel 304 Reducer,Fittings,47.88,1,Size: 1in; Material: Stainless Steel 304; Thread: NPT; Type: Reducer
+MS-FIT-0140,1in Stainless Steel 304 Union,Fittings,19.39,0,Size: 1in; Material: Stainless Steel 304; Thread: NPT; Type: Union
+MS-FIT-0150,1in PVC Sch 80 Union,Fittings,46.66,76,Size: 1in; Material: PVC Sch 80; Thread: NPT; Type: Union
+MS-FIT-0160,1/4in Brass Elbow 90deg,Fittings,41.79,235,Size: 1/4in; Material: Brass; Thread: NPT; Type: Elbow 90deg
+MS-FIT-0170,3/4in Stainless Steel 304 Coupling,Fittings,24.71,91,Size: 3/4in; Material: Stainless Steel 304; Thread: NPT; Type: Coupling
+MS-FIT-0180,1in PVC Sch 80 Coupling,Fittings,13.82,70,Size: 1in; Material: PVC Sch 80; Thread: NPT; Type: Coupling
+MS-FIT-0190,1/4in Brass Union,Fittings,30.68,0,Size: 1/4in; Material: Brass; Thread: NPT; Type: Union
+MS-FIT-0200,1in Brass Coupling,Fittings,4.58,30,Size: 1in; Material: Brass; Thread: NPT; Type: Coupling
+MS-FIT-0210,1/2in Brass Tee,Fittings,23,73,Size: 1/2in; Material: Brass; Thread: NPT; Type: Tee
+MS-FIT-0220,3/4in Brass Coupling,Fittings,43.96,0,Size: 3/4in; Material: Brass; Thread: NPT; Type: Coupling
+MS-FIT-0230,1in PVC Sch 80 Reducer,Fittings,3.69,8,Size: 1in; Material: PVC Sch 80; Thread: NPT; Type: Reducer
+MS-FIT-0240,1/2in PVC Sch 80 Tee,Fittings,38.93,24,Size: 1/2in; Material: PVC Sch 80; Thread: NPT; Type: Tee
+MS-FIT-0250,1/4in Stainless Steel 304 Union,Fittings,29.21,0,Size: 1/4in; Material: Stainless Steel 304; Thread: NPT; Type: Union
+MS-FIT-0260,3/4in PVC Sch 80 Union,Fittings,41.53,79,Size: 3/4in; Material: PVC Sch 80; Thread: NPT; Type: Union
+MS-FIT-0270,1-1/2in Stainless Steel 304 Coupling,Fittings,11.39,1,Size: 1-1/2in; Material: Stainless Steel 304; Thread: NPT; Type: Coupling
+MS-FIT-0280,3/4in Brass Reducer,Fittings,21.42,106,Size: 3/4in; Material: Brass; Thread: NPT; Type: Reducer
+MS-FIT-0290,1-1/2in Brass Reducer,Fittings,36.24,13,Size: 1-1/2in; Material: Brass; Thread: NPT; Type: Reducer
+MS-FIT-0300,1/2in Stainless Steel 304 Tee,Fittings,40.69,26,Size: 1/2in; Material: Stainless Steel 304; Thread: NPT; Type: Tee
+MS-PMP-0110,3HP Peristaltic Pump,Pumps,1509.08,100,Power: 3HP; Type: Peristaltic; Voltage: 415V 3Ph; Max Flow: 40 L/min
+MS-PMP-0120,1HP Submersible Pump,Pumps,123.18,0,Power: 1HP; Type: Submersible; Voltage: 230V 1Ph; Max Flow: 80 L/min
+MS-PMP-0130,1HP Centrifugal Pump,Pumps,1467.96,80,Power: 1HP; Type: Centrifugal; Voltage: 415V 3Ph; Max Flow: 200 L/min
+MS-PMP-0140,5HP Diaphragm Pump,Pumps,1042.73,0,Power: 5HP; Type: Diaphragm; Voltage: 230V 1Ph; Max Flow: 80 L/min
+MS-PMP-0150,0.25HP Peristaltic Pump,Pumps,213.61,18,Power: 0.25HP; Type: Peristaltic; Voltage: 230V 1Ph; Max Flow: 80 L/min
+MS-PMP-0160,5HP Submersible Pump,Pumps,1717.8,6,Power: 5HP; Type: Submersible; Voltage: 415V 3Ph; Max Flow: 120 L/min
+MS-PMP-0170,1HP Diaphragm Pump,Pumps,1770.98,14,Power: 1HP; Type: Diaphragm; Voltage: 415V 3Ph; Max Flow: 40 L/min
+MS-PMP-0180,0.25HP Diaphragm Pump,Pumps,1282.45,85,Power: 0.25HP; Type: Diaphragm; Voltage: 230V 1Ph; Max Flow: 40 L/min
+MS-PMP-0190,0.5HP Peristaltic Pump,Pumps,325.15,507,Power: 0.5HP; Type: Peristaltic; Voltage: 230V 1Ph; Max Flow: 200 L/min
+MS-PMP-0200,5HP Centrifugal Pump,Pumps,90.89,390,Power: 5HP; Type: Centrifugal; Voltage: 230V 1Ph; Max Flow: 120 L/min
+MS-PMP-0210,0.5HP Gear Pump,Pumps,1771.31,79,Power: 0.5HP; Type: Gear; Voltage: 230V 1Ph; Max Flow: 20 L/min
+MS-PMP-0220,0.5HP Submersible Pump,Pumps,534.95,0,Power: 0.5HP; Type: Submersible; Voltage: 415V 3Ph; Max Flow: 20 L/min
+MS-PMP-0230,5HP Peristaltic Pump,Pumps,1299.19,59,Power: 5HP; Type: Peristaltic; Voltage: 230V 1Ph; Max Flow: 80 L/min
+MS-PMP-0240,3HP Diaphragm Pump,Pumps,1860.04,50,Power: 3HP; Type: Diaphragm; Voltage: 415V 3Ph; Max Flow: 20 L/min
+MS-PMP-0250,3HP Gear Pump,Pumps,1063.97,113,Power: 3HP; Type: Gear; Voltage: 415V 3Ph; Max Flow: 40 L/min
+MS-PMP-0260,5HP Gear Pump,Pumps,673.34,0,Power: 5HP; Type: Gear; Voltage: 230V 1Ph; Max Flow: 200 L/min
+MS-PMP-0270,0.25HP Gear Pump,Pumps,190.13,179,Power: 0.25HP; Type: Gear; Voltage: 415V 3Ph; Max Flow: 40 L/min
+MS-PMP-0280,0.25HP Centrifugal Pump,Pumps,617.7,52,Power: 0.25HP; Type: Centrifugal; Voltage: 415V 3Ph; Max Flow: 20 L/min
+MS-PMP-0290,2HP Centrifugal Pump,Pumps,1612.63,0,Power: 2HP; Type: Centrifugal; Voltage: 230V 1Ph; Max Flow: 80 L/min
+MS-PMP-0300,3HP Submersible Pump,Pumps,484.69,0,Power: 3HP; Type: Submersible; Voltage: 230V 1Ph; Max Flow: 200 L/min
+MS-BRG-0110,Pillow Block Bearing UCP215,Bearings,7.14,105,Bore: 15mm; Type: Pillow Block; Seal: 2RS; Series: UCP200
+MS-BRG-0120,Angular Contact Bearing 7217,Bearings,93.64,0,Bore: 17mm; Type: Angular Contact; Seal: 2RS; Series: 7200
+MS-BRG-0130,Deep Groove Ball Bearing 6225,Bearings,93.54,8,Bore: 25mm; Type: Deep Groove Ball; Seal: Open; Series: 6200
+MS-BRG-0140,Cylindrical Roller Bearing NU210,Bearings,17.88,15,Bore: 10mm; Type: Cylindrical Roller; Seal: 2RS; Series: NU200
+MS-BRG-0150,Deep Groove Ball Bearing 6230,Bearings,42.37,13,Bore: 30mm; Type: Deep Groove Ball; Seal: Open; Series: 6200
+MS-BRG-0160,Deep Groove Ball Bearing 6312,Bearings,25.5,0,Bore: 12mm; Type: Deep Groove Ball; Seal: 2RS; Series: 6300
+MS-BRG-0170,Cylindrical Roller Bearing NU217,Bearings,79.83,0,Bore: 17mm; Type: Cylindrical Roller; Seal: Open; Series: NU200
+MS-BRG-0180,Deep Groove Ball Bearing 6315,Bearings,45.29,130,Bore: 15mm; Type: Deep Groove Ball; Seal: ZZ; Series: 6300
+MS-BRG-0190,Pillow Block Bearing UCP230,Bearings,71.69,0,Bore: 30mm; Type: Pillow Block; Seal: 2RS; Series: UCP200
+MS-BRG-0200,Deep Groove Ball Bearing 6317,Bearings,41.52,0,Bore: 17mm; Type: Deep Groove Ball; Seal: 2RS; Series: 6300
+MS-BRG-0210,Pillow Block Bearing UCP212,Bearings,70.56,91,Bore: 12mm; Type: Pillow Block; Seal: Open; Series: UCP200
+MS-BRG-0220,Angular Contact Bearing 7212,Bearings,88.2,95,Bore: 12mm; Type: Angular Contact; Seal: ZZ; Series: 7200
+MS-BRG-0230,Deep Groove Ball Bearing 6310,Bearings,52.11,743,Bore: 10mm; Type: Deep Groove Ball; Seal: 2RS; Series: 6300
+MS-BRG-0240,Deep Groove Ball Bearing 6212,Bearings,40.53,3,Bore: 12mm; Type: Deep Groove Ball; Seal: ZZ; Series: 6200
+MS-BRG-0250,Pillow Block Bearing UCP235,Bearings,92.11,48,Bore: 35mm; Type: Pillow Block; Seal: 2RS; Series: UCP200
+MS-BRG-0260,Angular Contact Bearing 7235,Bearings,17.73,12,Bore: 35mm; Type: Angular Contact; Seal: 2RS; Series: 7200
+MS-BRG-0270,Cylindrical Roller Bearing NU220,Bearings,88.19,0,Bore: 20mm; Type: Cylindrical Roller; Seal: 2RS; Series: NU200
+MS-BRG-0280,Cylindrical Roller Bearing NU212,Bearings,62.82,4,Bore: 12mm; Type: Cylindrical Roller; Seal: 2RS; Series: NU200
+MS-BRG-0290,Angular Contact Bearing 7230,Bearings,28.89,10,Bore: 30mm; Type: Angular Contact; Seal: ZZ; Series: 7200
+MS-BRG-0300,Deep Groove Ball Bearing 6210,Bearings,7.51,116,Bore: 10mm; Type: Deep Groove Ball; Seal: Open; Series: 6200
+MS-FST-0110,M8 Socket Cap Screw (Box of 100),Fasteners,48.33,0,Diameter: M8; Grade: 10.9; Finish: Zinc Plated; Qty: 100
+MS-FST-0120,M12 Anchor Bolt (Box of 100),Fasteners,45.86,0,Diameter: M12; Grade: 8.8; Finish: Zinc Plated; Qty: 100
+MS-FST-0130,M8 Hex Bolt (Box of 100),Fasteners,11.91,47,Diameter: M8; Grade: 8.8; Finish: Plain; Qty: 100
+MS-FST-0140,M8 Anchor Bolt (Box of 100),Fasteners,36.24,185,Diameter: M8; Grade: 10.9; Finish: Black Oxide; Qty: 100
+MS-FST-0150,M16 Anchor Bolt (Box of 100),Fasteners,49.37,593,Diameter: M16; Grade: 10.9; Finish: Zinc Plated; Qty: 100
+MS-FST-0160,M20 Socket Cap Screw (Box of 100),Fasteners,19.75,0,Diameter: M20; Grade: A2-70; Finish: Plain; Qty: 100
+MS-FST-0170,M20 Hex Nut (Box of 100),Fasteners,21.5,5,Diameter: M20; Grade: 8.8; Finish: Black Oxide; Qty: 100
+MS-FST-0180,M6 Socket Cap Screw (Box of 100),Fasteners,41.3,0,Diameter: M6; Grade: A2-70; Finish: Black Oxide; Qty: 100
+MS-FST-0190,M6 Hex Nut (Box of 100),Fasteners,62.03,0,Diameter: M6; Grade: 10.9; Finish: Zinc Plated; Qty: 100
+MS-FST-0200,M20 Flat Washer (Box of 100),Fasteners,4.52,96,Diameter: M20; Grade: A2-70; Finish: Black Oxide; Qty: 100
+MS-FST-0210,M16 Socket Cap Screw (Box of 100),Fasteners,17.48,14,Diameter: M16; Grade: 10.9; Finish: Plain; Qty: 100
+MS-FST-0220,M6 Anchor Bolt (Box of 100),Fasteners,17.9,0,Diameter: M6; Grade: 10.9; Finish: Black Oxide; Qty: 100
+MS-FST-0230,M6 Hex Bolt (Box of 100),Fasteners,42.21,78,Diameter: M6; Grade: A2-70; Finish: Zinc Plated; Qty: 100
+MS-FST-0240,M8 Flat Washer (Box of 100),Fasteners,65.5,6,Diameter: M8; Grade: A2-70; Finish: Plain; Qty: 100
+MS-FST-0250,M10 Flat Washer (Box of 100),Fasteners,23.97,10,Diameter: M10; Grade: A2-70; Finish: Black Oxide; Qty: 100
+MS-FST-0260,M12 Hex Nut (Box of 100),Fasteners,8.84,96,Diameter: M12; Grade: A2-70; Finish: Zinc Plated; Qty: 100
+MS-FST-0270,M12 Flat Washer (Box of 100),Fasteners,21.45,1,Diameter: M12; Grade: 8.8; Finish: Zinc Plated; Qty: 100
+MS-FST-0280,M16 Hex Bolt (Box of 100),Fasteners,8.49,0,Diameter: M16; Grade: 8.8; Finish: Black Oxide; Qty: 100
+MS-FST-0290,M12 Hex Bolt (Box of 100),Fasteners,60.19,11,Diameter: M12; Grade: A2-70; Finish: Zinc Plated; Qty: 100
+MS-FST-0300,M10 Hex Nut (Box of 100),Fasteners,45,0,Diameter: M10; Grade: 8.8; Finish: Plain; Qty: 100
+MS-HSE-0110,3/4in Steam Hose 10m,Hoses,80.66,72,ID: 3/4in; Material: EPDM; Length: 10m; Working Pressure: 20 bar
+MS-HSE-0120,1/2in Air Hose 10m,Hoses,208.23,5,ID: 1/2in; Material: PVC; Length: 10m; Working Pressure: 20 bar
+MS-HSE-0130,1/4in Water Hose 10m,Hoses,278.3,0,ID: 1/4in; Material: EPDM; Length: 10m; Working Pressure: 20 bar
+MS-HSE-0140,3/4in Chemical Hose 10m,Hoses,259.09,14,ID: 3/4in; Material: PTFE; Length: 10m; Working Pressure: 250 bar
+MS-HSE-0150,1/4in Chemical Hose 10m,Hoses,94.18,0,ID: 1/4in; Material: PTFE; Length: 10m; Working Pressure: 20 bar
+MS-HSE-0160,3/8in Chemical Hose 10m,Hoses,252.98,0,ID: 3/8in; Material: PTFE; Length: 10m; Working Pressure: 100 bar
+MS-HSE-0170,1/4in Hydraulic Hose 10m,Hoses,269.06,0,ID: 1/4in; Material: Rubber; Length: 10m; Working Pressure: 10 bar
+MS-HSE-0180,1/2in Water Hose 10m,Hoses,297.14,707,ID: 1/2in; Material: EPDM; Length: 10m; Working Pressure: 20 bar
+MS-HSE-0190,1in Hydraulic Hose 10m,Hoses,144.37,1,ID: 1in; Material: Rubber; Length: 10m; Working Pressure: 20 bar
+MS-HSE-0200,3/4in Hydraulic Hose 10m,Hoses,288.87,855,ID: 3/4in; Material: Rubber; Length: 10m; Working Pressure: 10 bar
+MS-HSE-0210,1/2in Hydraulic Hose 10m,Hoses,106.94,899,ID: 1/2in; Material: Rubber; Length: 10m; Working Pressure: 10 bar
+MS-HSE-0220,3/4in Air Hose 10m,Hoses,181.92,0,ID: 3/4in; Material: PVC; Length: 10m; Working Pressure: 250 bar
+MS-HSE-0230,3/8in Water Hose 10m,Hoses,252.28,201,ID: 3/8in; Material: EPDM; Length: 10m; Working Pressure: 100 bar
+MS-HSE-0240,1/4in Steam Hose 10m,Hoses,119.69,0,ID: 1/4in; Material: EPDM; Length: 10m; Working Pressure: 250 bar
+MS-HSE-0250,1in Steam Hose 10m,Hoses,134.73,0,ID: 1in; Material: EPDM; Length: 10m; Working Pressure: 20 bar
+MS-HSE-0260,3/8in Air Hose 10m,Hoses,184.76,0,ID: 3/8in; Material: PVC; Length: 10m; Working Pressure: 250 bar
+MS-HSE-0270,1/2in Chemical Hose 10m,Hoses,129.82,0,ID: 1/2in; Material: PTFE; Length: 10m; Working Pressure: 10 bar
+MS-HSE-0280,1in Water Hose 10m,Hoses,311.94,0,ID: 1in; Material: EPDM; Length: 10m; Working Pressure: 250 bar
+MS-HSE-0290,1/2in Steam Hose 10m,Hoses,278.22,16,ID: 1/2in; Material: EPDM; Length: 10m; Working Pressure: 100 bar
+MS-HSE-0300,1/4in Air Hose 10m,Hoses,61.77,0,ID: 1/4in; Material: PVC; Length: 10m; Working Pressure: 100 bar
+MS-GSK-0110,DN80 Flange Gasket,Gaskets & Seals,25.7,23,Size: DN80; Material: PTFE; Temp Max: 450C; Class: 150#
+MS-GSK-0120,DN100 Spiral Wound Gasket,Gaskets & Seals,7.03,379,Size: DN100; Material: SS/Graphite; Temp Max: 260C; Class: 150#
+MS-GSK-0130,DN150 Spiral Wound Gasket,Gaskets & Seals,32.44,3,Size: DN150; Material: SS/Graphite; Temp Max: 260C; Class: 150#
+MS-GSK-0140,DN25 Oil Seal,Gaskets & Seals,26.22,649,Size: DN25; Material: Viton; Temp Max: 450C; Class: 300#
+MS-GSK-0150,DN150 Ring Gasket,Gaskets & Seals,24.4,440,Size: DN150; Material: Rubber; Temp Max: 200C; Class: 300#
+MS-GSK-0160,DN100 O-Ring Kit,Gaskets & Seals,34.31,514,Size: DN100; Material: NBR; Temp Max: 450C; Class: 150#
+MS-GSK-0170,DN100 Ring Gasket,Gaskets & Seals,29.17,0,Size: DN100; Material: Rubber; Temp Max: 450C; Class: 150#
+MS-GSK-0180,DN25 Flange Gasket,Gaskets & Seals,27.8,716,Size: DN25; Material: PTFE; Temp Max: 200C; Class: 300#
+MS-GSK-0190,DN80 Ring Gasket,Gaskets & Seals,14.9,120,Size: DN80; Material: Rubber; Temp Max: 450C; Class: 150#
+MS-GSK-0200,DN80 Oil Seal,Gaskets & Seals,28.7,8,Size: DN80; Material: Viton; Temp Max: 450C; Class: 150#
+MS-GSK-0210,DN80 Spiral Wound Gasket,Gaskets & Seals,7.41,68,Size: DN80; Material: SS/Graphite; Temp Max: 260C; Class: 150#
+MS-GSK-0220,DN80 O-Ring Kit,Gaskets & Seals,11.52,22,Size: DN80; Material: NBR; Temp Max: 260C; Class: 150#
+MS-GSK-0230,DN100 Flange Gasket,Gaskets & Seals,36.5,6,Size: DN100; Material: PTFE; Temp Max: 200C; Class: 150#
+MS-GSK-0240,DN25 O-Ring Kit,Gaskets & Seals,22.85,0,Size: DN25; Material: NBR; Temp Max: 450C; Class: 300#
+MS-GSK-0250,DN25 Ring Gasket,Gaskets & Seals,36.89,0,Size: DN25; Material: Rubber; Temp Max: 260C; Class: 300#
+MS-GSK-0260,DN50 Spiral Wound Gasket,Gaskets & Seals,40.4,7,Size: DN50; Material: SS/Graphite; Temp Max: 450C; Class: 300#
+MS-GSK-0270,DN50 Flange Gasket,Gaskets & Seals,3.69,0,Size: DN50; Material: PTFE; Temp Max: 200C; Class: 150#
+MS-GSK-0280,DN50 O-Ring Kit,Gaskets & Seals,30.68,10,Size: DN50; Material: NBR; Temp Max: 260C; Class: 300#
+MS-GSK-0290,DN50 Oil Seal,Gaskets & Seals,16.47,11,Size: DN50; Material: Viton; Temp Max: 200C; Class: 150#
+MS-GSK-0300,DN150 Oil Seal,Gaskets & Seals,45.23,95,Size: DN150; Material: Viton; Temp Max: 260C; Class: 150#
+MS-FLT-0110,Air Compressor Filter 25 micron,Filters,162.69,624,Rating: 25 micron; Type: Air Compressor Filter; Housing: Steel; Flow: 60 L/min
+MS-FLT-0120,Fuel Filter 1 micron,Filters,104.35,708,Rating: 1 micron; Type: Fuel Filter; Housing: Aluminium; Flow: 150 L/min
+MS-FLT-0130,Fuel Filter 5 micron,Filters,160.2,1,Rating: 5 micron; Type: Fuel Filter; Housing: Nylon; Flow: 60 L/min
+MS-FLT-0140,Inline Water Filter 1 micron,Filters,18.14,1,Rating: 1 micron; Type: Inline Water Filter; Housing: Steel; Flow: 150 L/min
+MS-FLT-0150,Air Compressor Filter 5 micron,Filters,134.6,0,Rating: 5 micron; Type: Air Compressor Filter; Housing: Aluminium; Flow: 150 L/min
+MS-FLT-0160,Air Compressor Filter 50 micron,Filters,60.36,28,Rating: 50 micron; Type: Air Compressor Filter; Housing: Nylon; Flow: 150 L/min
+MS-FLT-0170,Strainer Basket 10 micron,Filters,143.11,0,Rating: 10 micron; Type: Strainer Basket; Housing: Nylon; Flow: 60 L/min
+MS-FLT-0180,Strainer Basket 1 micron,Filters,24.96,0,Rating: 1 micron; Type: Strainer Basket; Housing: Aluminium; Flow: 10 L/min
+MS-FLT-0190,Fuel Filter 25 micron,Filters,181.06,7,Rating: 25 micron; Type: Fuel Filter; Housing: Nylon; Flow: 10 L/min
+MS-FLT-0200,Air Compressor Filter 10 micron,Filters,23.65,3,Rating: 10 micron; Type: Air Compressor Filter; Housing: Nylon; Flow: 150 L/min
+MS-FLT-0210,Hydraulic Oil Filter 100 micron,Filters,20.97,0,Rating: 100 micron; Type: Hydraulic Oil Filter; Housing: Aluminium; Flow: 30 L/min
+MS-FLT-0220,Inline Water Filter 25 micron,Filters,199.91,0,Rating: 25 micron; Type: Inline Water Filter; Housing: Nylon; Flow: 60 L/min
+MS-FLT-0230,Fuel Filter 100 micron,Filters,106.62,0,Rating: 100 micron; Type: Fuel Filter; Housing: Nylon; Flow: 30 L/min
+MS-FLT-0240,Hydraulic Oil Filter 10 micron,Filters,35.95,66,Rating: 10 micron; Type: Hydraulic Oil Filter; Housing: Nylon; Flow: 10 L/min
+MS-FLT-0250,Strainer Basket 25 micron,Filters,177.78,87,Rating: 25 micron; Type: Strainer Basket; Housing: Nylon; Flow: 30 L/min
+MS-FLT-0260,Inline Water Filter 50 micron,Filters,175.77,823,Rating: 50 micron; Type: Inline Water Filter; Housing: Nylon; Flow: 150 L/min
+MS-FLT-0270,Hydraulic Oil Filter 50 micron,Filters,117.61,0,Rating: 50 micron; Type: Hydraulic Oil Filter; Housing: Nylon; Flow: 60 L/min
+MS-FLT-0280,Strainer Basket 50 micron,Filters,191.2,744,Rating: 50 micron; Type: Strainer Basket; Housing: Steel; Flow: 10 L/min
+MS-FLT-0290,Hydraulic Oil Filter 5 micron,Filters,148.18,8,Rating: 5 micron; Type: Hydraulic Oil Filter; Housing: Steel; Flow: 150 L/min
+MS-FLT-0300,Inline Water Filter 100 micron,Filters,100.21,454,Rating: 100 micron; Type: Inline Water Filter; Housing: Steel; Flow: 10 L/min
+MS-MTR-0110,0.75kW Stepper Motor,Motors,158.21,285,Power: 0.75kW; Type: Stepper Motor; Speed: 960 RPM; Frame: 80
+MS-MTR-0120,0.18kW Servo Motor,Motors,942.24,9,Power: 0.18kW; Type: Servo Motor; Speed: 960 RPM; Frame: 71
+MS-MTR-0130,4kW Gear Motor,Motors,316.71,0,Power: 4kW; Type: Gear Motor; Speed: 960 RPM; Frame: 80
+MS-MTR-0140,1.5kW Servo Motor,Motors,929.6,0,Power: 1.5kW; Type: Servo Motor; Speed: 2880 RPM; Frame: 90S
+MS-MTR-0150,1.5kW Stepper Motor,Motors,442.76,50,Power: 1.5kW; Type: Stepper Motor; Speed: 960 RPM; Frame: 71
+MS-MTR-0160,1.5kW BLDC Motor,Motors,54.68,61,Power: 1.5kW; Type: BLDC Motor; Speed: 960 RPM; Frame: 90S
+MS-MTR-0170,4kW IE3 Induction Motor,Motors,1008.5,0,Power: 4kW; Type: IE3 Induction Motor; Speed: 2880 RPM; Frame: 90S
+MS-MTR-0180,0.75kW BLDC Motor,Motors,860.48,870,Power: 0.75kW; Type: BLDC Motor; Speed: 2880 RPM; Frame: 100L
+MS-MTR-0190,0.18kW BLDC Motor,Motors,891.2,8,Power: 0.18kW; Type: BLDC Motor; Speed: 2880 RPM; Frame: 80
+MS-MTR-0200,0.18kW Gear Motor,Motors,914.91,0,Power: 0.18kW; Type: Gear Motor; Speed: 960 RPM; Frame: 71
+MS-MTR-0210,0.37kW Servo Motor,Motors,165.39,460,Power: 0.37kW; Type: Servo Motor; Speed: 1440 RPM; Frame: 90S
+MS-MTR-0220,1.5kW Gear Motor,Motors,794.17,2,Power: 1.5kW; Type: Gear Motor; Speed: 2880 RPM; Frame: 80
+MS-MTR-0230,2.2kW Stepper Motor,Motors,974.41,0,Power: 2.2kW; Type: Stepper Motor; Speed: 2880 RPM; Frame: 112M
+MS-MTR-0240,7.5kW IE3 Induction Motor,Motors,912.33,0,Power: 7.5kW; Type: IE3 Induction Motor; Speed: 2880 RPM; Frame: 90S
+MS-MTR-0250,0.18kW Stepper Motor,Motors,128.16,9,Power: 0.18kW; Type: Stepper Motor; Speed: 2880 RPM; Frame: 80
+MS-MTR-0260,4kW BLDC Motor,Motors,162.43,0,Power: 4kW; Type: BLDC Motor; Speed: 2880 RPM; Frame: 100L
+MS-MTR-0270,4kW Servo Motor,Motors,744.41,4,Power: 4kW; Type: Servo Motor; Speed: 1440 RPM; Frame: 112M
+MS-MTR-0280,2.2kW Gear Motor,Motors,1013.51,0,Power: 2.2kW; Type: Gear Motor; Speed: 1440 RPM; Frame: 80
+MS-MTR-0290,1.5kW IE3 Induction Motor,Motors,479.76,0,Power: 1.5kW; Type: IE3 Induction Motor; Speed: 1440 RPM; Frame: 90S
+MS-MTR-0300,0.37kW IE3 Induction Motor,Motors,419.14,108,Power: 0.37kW; Type: IE3 Induction Motor; Speed: 1440 RPM; Frame: 100L
+MS-SNS-0110,Temperature Sensor PT100 0-250C,Sensors,274.9,1,Range: 0-250C; Output: 0-10V; Supply: 24VDC; IP: IP67
+MS-SNS-0120,Pressure Transmitter 0-250C,Sensors,201.49,142,Range: 0-250C; Output: 0-10V; Supply: 24VDC; IP: IP67
+MS-SNS-0130,Flow Switch 0-100C,Sensors,188.96,74,Range: 0-100C; Output: NPN NO; Supply: 24VDC; IP: IP68
+MS-SNS-0140,Temperature Sensor PT100 0-100C,Sensors,301.46,0,Range: 0-100C; Output: PNP NO; Supply: 24VDC; IP: IP67
+MS-SNS-0150,Flow Switch 18mm,Sensors,92.23,0,Range: 18mm; Output: PNP NO; Supply: 24VDC; IP: IP67
+MS-SNS-0160,Proximity Sensor 0-16 bar,Sensors,262.13,537,Range: 0-16 bar; Output: NPN NO; Supply: 24VDC; IP: IP68
+MS-SNS-0170,Level Sensor 0-16 bar,Sensors,251.32,0,Range: 0-16 bar; Output: NPN NO; Supply: 24VDC; IP: IP67
+MS-SNS-0180,Pressure Transmitter 12mm,Sensors,283.89,0,Range: 12mm; Output: NPN NO; Supply: 24VDC; IP: IP67
+MS-SNS-0190,Proximity Sensor 0-10 bar,Sensors,247.21,0,Range: 0-10 bar; Output: NPN NO; Supply: 24VDC; IP: IP68
+MS-SNS-0200,Temperature Sensor PT100 12mm,Sensors,76.55,100,Range: 12mm; Output: NPN NO; Supply: 24VDC; IP: IP67
+MS-SNS-0210,Proximity Sensor 0-250C,Sensors,240.76,0,Range: 0-250C; Output: 0-10V; Supply: 24VDC; IP: IP67
+MS-SNS-0220,Flow Switch 12mm,Sensors,195.23,57,Range: 12mm; Output: NPN NO; Supply: 24VDC; IP: IP68
+MS-SNS-0230,Pressure Transmitter 0-100C,Sensors,292.25,396,Range: 0-100C; Output: PNP NO; Supply: 24VDC; IP: IP67
+MS-SNS-0240,Temperature Sensor PT100 0-10 bar,Sensors,21.27,1,Range: 0-10 bar; Output: PNP NO; Supply: 24VDC; IP: IP68
+MS-SNS-0250,Pressure Transmitter 8mm,Sensors,301.89,146,Range: 8mm; Output: 4-20mA; Supply: 24VDC; IP: IP67
+MS-SNS-0260,Level Sensor 12mm,Sensors,87.68,11,Range: 12mm; Output: 0-10V; Supply: 24VDC; IP: IP65
+MS-SNS-0270,Proximity Sensor 18mm,Sensors,47.96,722,Range: 18mm; Output: NPN NO; Supply: 24VDC; IP: IP65
+MS-SNS-0280,Level Sensor 0-10 bar,Sensors,134.2,0,Range: 0-10 bar; Output: PNP NO; Supply: 24VDC; IP: IP65
+MS-SNS-0290,Level Sensor 0-100C,Sensors,286.11,10,Range: 0-100C; Output: PNP NO; Supply: 24VDC; IP: IP65
+MS-SNS-0300,Flow Switch 8mm,Sensors,164.11,93,Range: 8mm; Output: PNP NO; Supply: 24VDC; IP: IP68

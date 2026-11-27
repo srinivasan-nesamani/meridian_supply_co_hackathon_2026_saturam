@@ -1,0 +1,5 @@
+boto3==1.44.11
+openai==3.59.0
+python-dotenv==1.2.4
+db-sqlite3==0.0.1
+click==8.5.1
