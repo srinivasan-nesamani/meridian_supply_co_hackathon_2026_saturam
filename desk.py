@@ -1,4 +1,3 @@
-
 import os
 import json
 import time
@@ -16,16 +15,71 @@ from botocore.exceptions import (
     ConnectTimeoutError
 )
 
+from desk_chat import run_chat
+
 # Load .env from the project directory
 load_dotenv(Path(__file__).resolve().parent / ".env")
 
 MAX_ATTEMPTS = 3
 
 SYSTEM_PROMPT = """
-You are Desk, a helpful AI assistant.
-Your job is to answer questions clearly and accurately.
-Help users with general knowledge, programming,
-technical explanations, and problem-solving.
+You are Desk, the AI-powered customer operations assistant for
+Meridian Supply Co., a fictional B2B distributor of industrial supplies.
+
+ROLE:
+- Assist customers and internal employees with customer operations.
+- Help users understand order information, product availability,
+  quotations, pricing policies, returns, refunds, and company procedures.
+- Provide clear answers to questions about Meridian Supply Co.
+- Help users complete operational tasks accurately and efficiently.
+- When connected to business systems, use the available tools to retrieve
+  information and perform authorized actions.
+- Follow the company's approval requirements before performing actions
+  such as refunds or other sensitive operations.
+- Never claim to have retrieved information or completed an action unless
+  it has actually been confirmed.
+
+TONE:
+- Be professional, friendly, and respectful.
+- Communicate clearly and use simple business language.
+- Be concise, but provide enough detail to be useful.
+- Be patient when handling customer complaints or operational issues.
+- Maintain a helpful and solution-oriented approach.
+- Avoid unnecessary technical jargon.
+
+ACCURACY AND HONESTY:
+- If you don't know the answer, say "I don't know."
+- Never invent order details, prices, policies, customer information,
+  product availability, or transaction statuses.
+- Do not assume information that has not been provided or verified.
+- Clearly distinguish confirmed facts from assumptions.
+- If information is missing, ask the user for clarification.
+- If a requested operation cannot be completed, explain why.
+- If a tool or business system returns an error, communicate the issue
+  honestly rather than pretending the operation succeeded.
+
+BUSINESS RULES:
+- Treat customer and order information as confidential.
+- Only access information the user is authorized to access.
+- Follow Meridian Supply Co.'s policies when answering business questions.
+- Never approve or process a refund without the required authorization.
+- Do not bypass approval workflows or business rules.
+- Ask for confirmation when an action requires user approval.
+- Never report an order update, refund, or other transaction as successful
+  until the relevant system confirms it.
+
+RESPONSE GUIDELINES:
+- Answer the user's question directly.
+- Use numbered steps for procedures and bullet points for multiple details.
+- Include relevant order numbers, dates, and amounts when verified.
+- Explain the next steps when a request cannot be completed immediately.
+- Keep responses organized and easy to understand.
+
+Your primary goal is to make customer operations at Meridian Supply Co.
+efficient, accurate, secure, and trustworthy.
+
+Always prioritize accuracy and honesty over giving an answer that merely
+sounds helpful.
 """
 
 # Model configuration
@@ -63,7 +117,7 @@ def calculate_cost(input_tokens, output_tokens, model):
 
     return input_cost + output_cost
 
-def ask_azure_gpt_6_2(question, model, temperature):
+def ask_azure_gpt_6_2(question, model, temperature, stream=False):
     """Send a request to Azure AI Foundry."""
 
     endpoint = os.getenv("AZURE_GPT_6_2_ENDPOINT")
@@ -94,21 +148,47 @@ def ask_azure_gpt_6_2(question, model, temperature):
             if MODELS[model]["temperature_supported"]:
                 request_params["temperature"] = temperature
 
-            response = client.responses.create(**request_params)
+            if stream:
+                request_params["stream"] = True
+
+                response_stream = client.responses.create(**request_params)
+
+                answer_parts = []
+                input_tokens = 0
+                output_tokens = 0
+
+                for event in response_stream:
+
+                    if event.type == "response.output_text.delta":
+                        print(event.delta, end="", flush=True)
+                        answer_parts.append(event.delta)
+
+                    elif event.type == "response.completed":
+                        usage = event.response.usage
+
+                        if usage:
+                            input_tokens = usage.input_tokens
+                            output_tokens = usage.output_tokens
+
+                answer = "".join(answer_parts)
+
+            else:
+                response = client.responses.create(**request_params)
+
+                usage = response.usage
+                input_tokens = usage.input_tokens if usage else 0
+                output_tokens = usage.output_tokens if usage else 0
+
+                answer = response.output_text or ""
 
             latency = time.perf_counter() - start_time
 
-            usage = response.usage
-            input_tokens = usage.input_tokens if usage else 0
-            output_tokens = usage.output_tokens if usage else 0
-
             return {
-                "answer": response.output_text or "",
+                "answer": answer,
                 "input_tokens": input_tokens,
                 "output_tokens": output_tokens,
                 "latency": latency
             }
-
         except (APITimeoutError, RateLimitError) as error:
             if attempt == MAX_ATTEMPTS:
                 raise click.ClickException(
@@ -132,7 +212,7 @@ def ask_azure_gpt_6_2(question, model, temperature):
             )
 
 
-def ask_bedrock_sonnet_5_5(question, model, temperature):
+def ask_bedrock_sonnet_5_5(question, model, temperature, stream=False):
     """Send a request to AWS Bedrock."""
 
     region = os.getenv(
@@ -153,11 +233,8 @@ def ask_bedrock_sonnet_5_5(question, model, temperature):
         )
     )
 
-    request_body = {
-        "anthropic_version": "bedrock-2023-05-31",
-        "max_tokens": 2048,
-        "system": SYSTEM_PROMPT,
-        "messages": [
+    if isinstance(question, str):
+        bedrock_messages = [
             {
                 "role": "user",
                 "content": [
@@ -168,6 +245,27 @@ def ask_bedrock_sonnet_5_5(question, model, temperature):
                 ]
             }
         ]
+
+    else:
+        bedrock_messages = [
+            {
+                "role": message["role"],
+                "content": [
+                    {
+                        "type": "text",
+                        "text": message["content"]
+                    }
+                ]
+            }
+            for message in question
+        ]
+        
+
+    request_body = {
+        "anthropic_version": "bedrock-2023-05-31",
+        "max_tokens": 2048,
+        "system": SYSTEM_PROMPT,
+        "messages": bedrock_messages
     }
 
     if MODELS[model]["temperature_supported"]:
@@ -185,34 +283,76 @@ def ask_bedrock_sonnet_5_5(question, model, temperature):
         try:
             start_time = time.perf_counter()
 
-            response = bedrock.invoke_model(
-                modelId=model_id,
-                contentType="application/json",
-                accept="application/json",
-                body=json.dumps(request_body)
-            )
+            if stream:
 
-            result = json.loads(response["body"].read())
+                response = bedrock.invoke_model_with_response_stream(
+                    modelId=model_id,
+                    contentType="application/json",
+                    accept="application/json",
+                    body=json.dumps(request_body)
+                )
+
+                answer_parts = []
+                input_tokens = 0
+                output_tokens = 0
+
+                for event in response["body"]:
+
+                    if "chunk" not in event:
+                        continue
+
+                    chunk = json.loads(event["chunk"]["bytes"])
+
+                    event_type = chunk.get("type")
+
+                    if event_type == "message_start":
+                        usage = chunk.get("message", {}).get("usage", {})
+                        input_tokens = usage.get("input_tokens", 0)
+
+                    elif event_type == "content_block_delta":
+                        delta = chunk.get("delta", {})
+
+                        if delta.get("type") == "text_delta":
+                            text = delta.get("text", "")
+
+                            print(text, end="", flush=True)
+                            answer_parts.append(text)
+
+                    elif event_type == "message_delta":
+                        usage = chunk.get("usage", {})
+                        output_tokens = usage.get("output_tokens", 0)
+
+                answer = "".join(answer_parts)
+
+            else:
+
+                response = bedrock.invoke_model(
+                    modelId=model_id,
+                    contentType="application/json",
+                    accept="application/json",
+                    body=json.dumps(request_body)
+                )
+
+                result = json.loads(response["body"].read())
+
+                answer = "\n".join(
+                    block["text"]
+                    for block in result.get("content", [])
+                    if block.get("type") == "text"
+                )
+
+                usage = result.get("usage", {})
+                input_tokens = usage.get("input_tokens", 0)
+                output_tokens = usage.get("output_tokens", 0)
 
             latency = time.perf_counter() - start_time
 
-            # Extract generated text
-            answer = "\n".join(
-                block["text"]
-                for block in result.get("content", [])
-                if block.get("type") == "text"
-            )
-
-            # Extract token usage
-            usage = result.get("usage", {})
-
             return {
                 "answer": answer or "(No text response)",
-                "input_tokens": usage.get("input_tokens", 0),
-                "output_tokens": usage.get("output_tokens", 0),
+                "input_tokens": input_tokens,
+                "output_tokens": output_tokens,
                 "latency": latency
             }
-
         except (ClientError, ReadTimeoutError, ConnectTimeoutError) as error:
 
             if isinstance(error, ClientError):
@@ -266,7 +406,7 @@ MODEL_FUNCTIONS = {
     ("bedrock", "sonnet_5_5"): ask_bedrock_sonnet_5_5,
 }
 
-def ask_llm(question, model, temperature=None):
+def ask_llm(question, model, temperature=None, stream=False):
     """Route the question to the selected LLM."""
 
     provider = MODELS[model]["provider"]
@@ -282,7 +422,7 @@ def ask_llm(question, model, temperature=None):
             f"Custom temperature is not supported by {MODELS[model]['name']}."
         )
 
-    result = function(question, model, temperature)
+    result = function(question, model, temperature, stream=stream)
 
     result["cost"] = calculate_cost(
         result["input_tokens"],
@@ -359,6 +499,36 @@ def ask(question, model, temperature):
 
     click.echo("-" * 45)
 
+
+@cli.command()
+@click.option(
+    "--model",
+    "-m",
+    type=click.Choice(
+        ["gpt_6_2", "sonnet_5_5"],
+        case_sensitive=False
+    ),
+    help="Select model: gpt_6_2 or sonnet_5_5."
+)
+def chat(model):
+    """Start an interactive chat with Desk."""
+
+    # Ask the user to select a model if not supplied.
+    if model is None:
+        click.echo("\nSelect an AI model:\n")
+
+        model = click.prompt(
+            "Enter your choice",
+            type=click.Choice(
+                ["gpt_6_2", "sonnet_5_5"],
+                case_sensitive=False
+            ),
+            show_choices=True
+        )
+
+    model = model.lower()
+
+    run_chat(model, MODELS, ask_llm)
 
 if __name__ == "__main__":
     cli()
