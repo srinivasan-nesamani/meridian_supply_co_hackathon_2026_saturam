@@ -10,11 +10,16 @@ dependencies = [
     "python-dotenv==1.2.4",
     "click==8.5.1",
     "boto3==1.44.11",
-    "tiktoken==0.14.0"
+    "tiktoken==0.14.0",
+    "pydantic==2.14.4"
 ]
 
 [project.scripts]
 desk = "desk:cli"
 
 [tool.setuptools]
-py-modules = ["desk", "desk_chat"]
+py-modules = ["desk", "desk_chat", "providers", "extract"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["desk_schema*"]

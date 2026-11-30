@@ -5,6 +5,8 @@ import json
 import re
 from pathlib import Path
 import tiktoken
+# from providers import *
+from providers import add_footer
 
 MAX_HISTORY_TOKENS = 3000
 
@@ -304,26 +306,13 @@ def run_chat(model, models, ask_llm):
 
             elapsed = time.perf_counter() - start_time
 
-            # Per-turn token usage.
-            input_tokens = result["input_tokens"]
-            output_tokens = result["output_tokens"]
-            turn_tokens = input_tokens + output_tokens
-
             # Update running session totals.
-            total_input_tokens += input_tokens
-            total_output_tokens += output_tokens
-            total_tokens += turn_tokens
-            
-            # Display horizontal footer.
-            click.echo("\n")
-            click.echo("-" * 100)
+            total_input_tokens += result["input_tokens"]
+            total_output_tokens += result["output_tokens"]
+            total_tokens += result["input_tokens"] + result["output_tokens"]
 
+            add_footer(result)
             click.echo(
-                f"Turn: Input {input_tokens} | "
-                f"Output {output_tokens} | "
-                f"Total {turn_tokens} tokens | "
-                f"Latency: {elapsed:.2f}s"
-                f"\n"
                 f"Session: Input {total_input_tokens} | "
                 f"Output {total_output_tokens} | "
                 f"Total {total_tokens} tokens"                                
