@@ -1,0 +1,18 @@
+From: Bilal Ahmed <bilal@xcelfab.example>
+To: MS Customer Operations <orders@ms-supply.example>
+Subject: order list
+Date: Fri, 20 Nov 2026 16:03:00 +0530
+Message-ID: <006.202611201603@xcelfab.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Please book this:
+
+MS-FIT-0160   60
+MS-FST-0235   20   (M6 hex bolts, box of 100)
+MS-BRG-0140   10
+
+Standard UPS is fine. Deliver by the 3rd Dec if possible.
+
+Bilal

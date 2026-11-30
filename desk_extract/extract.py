@@ -21,7 +21,7 @@ from providers import (
 ORDER_SCHEMA = OrderRequest.model_json_schema()
 
 # After the first attempt fails validation, re-prompt up to this many times.
-MAX_REPAIR_ATTEMPTS = 2
+MAX_REPAIR_ATTEMPTS = 1
 
 # When a directory is given, these file types are picked up from it.
 EMAIL_EXTENSIONS = {".eml", ".txt"}
@@ -397,14 +397,14 @@ def expand_inputs(paths):
     "--output",
     "-o",
     type=click.Path(dir_okay=False),
-    default="results.jsonl",
+    default="desk_extract/results.jsonl",
     show_default=True,
     help="JSONL file that receives one line per email.",
 )
 @click.option(
     "--review-dir",
     type=click.Path(file_okay=False),
-    default="needs_review",
+    default="desk_extract/needs_review",
     show_default=True,
     help="Emails that could not be validated are copied here.",
 )

@@ -18,8 +18,8 @@ dependencies = [
 desk = "desk:cli"
 
 [tool.setuptools]
-py-modules = ["desk", "desk_chat", "providers", "extract"]
+py-modules = ["desk", "desk_chat", "providers"]
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["desk_schema*"]
+include = ["desk_schema*", "desk_extract*"]

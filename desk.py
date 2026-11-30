@@ -5,7 +5,7 @@ from providers import (
     ask_azure_gpt_6_2,
     ask_bedrock_sonnet_5_5,
 )
-from extract import extract as extract_command
+from desk_extract.extract import extract as extract_command
 from desk_chat import run_chat
 
 # for new models add the appropriate function entry here
