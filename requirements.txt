@@ -5,3 +5,5 @@ db-sqlite3==0.0.1
 click==8.5.1
 tiktoken==0.14.0
 pydantic==2.14.4
+qdrant-client==1.20.0
+google-genai==3.6.1

@@ -7,6 +7,7 @@ from providers import (
 )
 from desk_extract.extract import extract as extract_command
 from desk_chat import run_chat
+from desk_ingest.rag import ingest as ingest_command
 
 # for new models add the appropriate function entry here
 # model naming syntax: ask_{provider}_{model}
@@ -140,6 +141,7 @@ def chat(model):
     run_chat(model, MODELS, ask_llm)
 
 cli.add_command(extract_command)
+cli.add_command(ingest_command)
 
 if __name__ == "__main__":
     cli()
