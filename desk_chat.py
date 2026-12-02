@@ -1,12 +1,16 @@
-
 import click
 import time
 import json
 import re
 from pathlib import Path
 import tiktoken
-# from providers import *
 from providers import add_footer
+from desk_ingest.retrieval import (
+    NOT_IN_DOCUMENTS,
+    build_rag_prompt,
+    print_retrieved_chunks,
+    retrieve,
+)
 
 MAX_HISTORY_TOKENS = 3000
 
@@ -143,13 +147,32 @@ def load_session(name):
     return session_data
 
 
-def run_chat(model, models, ask_llm):
+def parse_toggle(argument, current):
+    """Turn '', 'on' or 'off' into the new True/False value (None if invalid)."""
+
+    value = argument.lower()
+
+    if value == "on":
+        return True
+
+    if value == "off":
+        return False
+
+    if value == "":
+        return not current
+
+    return None
+
+
+def run_chat(model, models, ask_llm, use_rag=True, debug=False):
     """
     Start an interactive chat session using the selected model.
 
     model: Selected model key.
     models: Existing MODELS dictionary from desk.py.
     ask_llm: Existing model-routing function from desk.py.
+    use_rag: Retrieve policy chunks for every question.
+    debug: Print the retrieved chunks and their scores each turn.
     """
 
     messages = []
@@ -162,9 +185,11 @@ def run_chat(model, models, ask_llm):
     click.echo("\n" + "=" * 50)
     click.echo("Welcome to Desk Chat")
     click.echo(f"Selected model: {model_name}")
+    click.echo(f"Retrieval: {'on' if use_rag else 'off'}")
     click.echo("=" * 50)
 
-    click.echo("Type exit to end the conversation.\n")
+    click.echo("Type exit to end the conversation.")
+    click.echo("Commands: /reset  /save <name>  /load <name>  /rag  /debug\n")
 
     chat_active = True
 
@@ -266,11 +291,33 @@ def run_chat(model, models, ask_llm):
 
                 continue
 
+            # /rag [on|off]  and  /debug [on|off]
+            elif command in ("/rag", "/debug"):
+
+                current = use_rag if command == "/rag" else debug
+                new_value = parse_toggle(argument, current)
+
+                if new_value is None:
+                    click.echo(f"Usage: {command} [on|off]\n")
+                    continue
+
+                if command == "/rag":
+                    use_rag = new_value
+                    label = "Retrieval"
+                else:
+                    debug = new_value
+                    label = "Debug"
+
+                click.echo(f"{label} is now {'on' if new_value else 'off'}.\n")
+                continue
+
             else:
                 click.echo(f"Unknown command: {command}\n")
                 continue
 
         # Add the user's message to conversation history.
+        # History always keeps the plain question, never the retrieved
+        # context, so it does not fill up with policy text.
         messages.append({
             "role": "user",
             "content": user_message
@@ -283,14 +330,45 @@ def run_chat(model, models, ask_llm):
             f"\n[Conversation history: {current_tokens}/{MAX_HISTORY_TOKENS} tokens]"
         )        
 
-        click.echo("\nDesk: ", nl=False)
-
         start_time = time.perf_counter()
 
         try:
-            # Send the complete conversation history.
+            # By default the model sees the history as it is.
+            request_messages = messages
+
+            if use_rag:
+                click.echo("\n[Searching the policy documents...]")
+
+                hits = retrieve(user_message)
+
+                click.echo(f"[Retrieved {len(hits)} chunk(s)]")
+
+                if debug:
+                    click.echo()
+                    print_retrieved_chunks(hits)
+
+                if not hits:
+                    # Nothing stored at all, so there is nothing to answer from.
+                    click.echo(f"\nDesk: {NOT_IN_DOCUMENTS}\n")
+
+                    messages.append({
+                        "role": "assistant",
+                        "content": NOT_IN_DOCUMENTS
+                    })
+                    continue
+
+                # Only this turn's request carries the context: the last
+                # message is swapped for the question plus retrieved chunks.
+                request_messages = messages[:-1] + [{
+                    "role": "user",
+                    "content": build_rag_prompt(user_message, hits)
+                }]
+
+            click.echo("\nDesk: ", nl=False)
+
+            # Send the conversation history.
             result = ask_llm(
-                messages,
+                request_messages,
                 model,
                 stream=True
             )

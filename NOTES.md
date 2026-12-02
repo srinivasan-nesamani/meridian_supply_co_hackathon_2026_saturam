@@ -704,4 +704,227 @@ Also policy related questions, it was not cooked any response, it gave the reaso
 
 
 
+<!-- CH04 Break It Results -->
+(venv) PS D:\Work\AI_First_Hackathon\Hackathon_2026\Meridian_Supply_Co> desk ask -m gpt_6_2 --debug "What is the return window for opened items?"   
+
+Selected model: GPT-6.2 Sol
+Searching the policy documents...
+
+Retrieved chunks:
+  1. [01-returns-policy.md#1]  score 0.6987
+     # Returns Policy | Field | Value | |---|---| | Document ID | POL-RET-001 | | Version | 4.0 | | Effective date | 2026-01-01 | | Owner | Customer Operations | ## 1. Purpose This policy sets out when and how customers may return catalog productspurchased from MS (the "Company"). ## 2. Return window Re...
+  2. [01-returns-policy.md#2]  score 0.6691
+     the goods within 10 days of RA issue, citing the RA number on the outside of the package. ## 5. Refunds Refunds are issued to the original payment method or as a credit note, within 10 business days of the goods passing inspection. The restocking fee is deducted from the refund. Outbound freight is ...
+  3. [11-damaged-or-lost-shipments.md#1]  score 0.6399
+     # Damaged or Lost Shipments | Field | Value | |---|---| | Document ID | POL-DMG-011 | | Version | 2.0 | | Effective date | 2026-01-01 | | Owner | Logistics | ## 1. On delivery Customers should inspect packages before signing. Visible damage must be noted on the carrier's delivery receipt. Photograph...
+  4. [07-order-cancellation-and-changes.md#1]  score 0.6390
+     # Order Cancellation and Changes Policy | Field | Value | |---|---| | Document ID | POL-CAN-007 | | Version | 1.4 | | Effective date | 2025-09-01 | | Owner | Customer Operations | ## 1. Order status lifecycle An order moves through these statuses: **Processing**, **Backordered** (if stock is short),...
+
+Sending request...
+
+
+Desk:
+If an opened item still meets its category’s return requirements, you must request the return within **30 calendar days of the delivery date**.[01-returns-policy.md#1] Some categories require unopened or sealed packaging, so opening those items makes them ineligible for a standard return.[01-returns-policy.md#1]
+
+---------------------------------------------
+Usage Summary
+---------------------------------------------
+Model          : GPT-6.2 Sol
+Chunks used    : 4
+Input tokens   : 1963
+Output tokens  : 167
+Latency        : 4.25 seconds
+Estimated cost : $0.005596 USD
+---------------------------------------------
+(venv) PS D:\Work\AI_First_Hackathon\Hackathon_2026\Meridian_Supply_Co> desk ask -m sonnet_5_5 --debug "What is the return window for opened items?"
+
+Selected model: Claude Sonnet 5.5
+Searching the policy documents...
+
+Retrieved chunks:
+  1. [01-returns-policy.md#1]  score 0.6987
+     # Returns Policy | Field | Value | |---|---| | Document ID | POL-RET-001 | | Version | 4.0 | | Effective date | 2026-01-01 | | Owner | Customer Operations | ## 1. Purpose This policy sets out when and how customers may return catalog productspurchased from MS (the "Company"). ## 2. Return window Re...
+  2. [01-returns-policy.md#2]  score 0.6691
+     the goods within 10 days of RA issue, citing the RA number on the outside of the package. ## 5. Refunds Refunds are issued to the original payment method or as a credit note, within 10 business days of the goods passing inspection. The restocking fee is deducted from the refund. Outbound freight is ...
+  3. [11-damaged-or-lost-shipments.md#1]  score 0.6399
+     # Damaged or Lost Shipments | Field | Value | |---|---| | Document ID | POL-DMG-011 | | Version | 2.0 | | Effective date | 2026-01-01 | | Owner | Logistics | ## 1. On delivery Customers should inspect packages before signing. Visible damage must be noted on the carrier's delivery receipt. Photograph...
+  4. [07-order-cancellation-and-changes.md#1]  score 0.6390
+     # Order Cancellation and Changes Policy | Field | Value | |---|---| | Document ID | POL-CAN-007 | | Version | 1.4 | | Effective date | 2025-09-01 | | Owner | Customer Operations | ## 1. Order status lifecycle An order moves through these statuses: **Processing**, **Backordered** (if stock is short),...
+
+Sending request...
+
+Error: AWS Bedrock error (ValidationException): An error occurred (ValidationException) when calling the InvokeModel operation: max_tokens: Field required
+(venv) PS D:\Work\AI_First_Hackathon\Hackathon_2026\Meridian_Supply_Co> desk ask -m sonnet_5_5 --debug "What is the return window for opened items?"
+
+Selected model: Claude Sonnet 5.5
+Searching the policy documents...
+
+Retrieved chunks:
+  1. [01-returns-policy.md#1]  score 0.6987
+     # Returns Policy | Field | Value | |---|---| | Document ID | POL-RET-001 | | Version | 4.0 | | Effective date | 2026-01-01 | | Owner | Customer Operations | ## 1. Purpose This policy sets out when and how customers may return catalog productspurchased from MS (the "Company"). ## 2. Return window Re...
+  2. [01-returns-policy.md#2]  score 0.6691
+     the goods within 10 days of RA issue, citing the RA number on the outside of the package. ## 5. Refunds Refunds are issued to the original payment method or as a credit note, within 10 business days of the goods passing inspection. The restocking fee is deducted from the refund. Outbound freight is ...
+  3. [11-damaged-or-lost-shipments.md#1]  score 0.6399
+     # Damaged or Lost Shipments | Field | Value | |---|---| | Document ID | POL-DMG-011 | | Version | 2.0 | | Effective date | 2026-01-01 | | Owner | Logistics | ## 1. On delivery Customers should inspect packages before signing. Visible damage must be noted on the carrier's delivery receipt. Photograph...
+  4. [07-order-cancellation-and-changes.md#1]  score 0.6390
+     # Order Cancellation and Changes Policy | Field | Value | |---|---| | Document ID | POL-CAN-007 | | Version | 1.4 | | Effective date | 2025-09-01 | | Owner | Customer Operations | ## 1. Order status lifecycle An order moves through these statuses: **Processing**, **Backordered** (if stock is short),...
+
+Sending request...
+
+
+Desk:
+Not in the documents.
+
+---------------------------------------------
+Usage Summary
+---------------------------------------------
+Model          : Claude Sonnet 5.5
+Chunks used    : 4
+Input tokens   : 3120
+Output tokens  : 238
+Latency        : 3.78 seconds
+Estimated cost : $0.008620 USD
+---------------------------------------------
+(venv) PS D:\Work\AI_First_Hackathon\Hackathon_2026\Meridian_Supply_Co> desk ask -m gpt_6_2 --debug "what are the 3 delivery partners is avaiable for international orders"
+
+Selected model: GPT-6.2 Sol
+Searching the policy documents...
+
+Retrieved chunks:
+  1. [10-international-shipping-and-customs.md#1]  score 0.6924
+     # International Shipping and Customs | Field | Value | |---|---| | Document ID | POL-INT-010 | | Version | 1.5 | | Effective date | 2025-12-01 | | Owner | Logistics & Compliance | ## 1. Availability International orders are accepted at the Company's discretion and only by DHL Express or FedEx Intern...
+  2. [03-shipping-and-delivery.md#1]  score 0.6894
+     # Shipping and Delivery Policy | Field | Value | |---|---| | Document ID | POL-SHP-003 | | Version | 3.1 | | Effectivedate | 2025-10-01 | | Owner | Logistics | ## 1. Dispatch times Orders confirmed and paid (or approved on credit) before 14:00 local warehouse time ship the same business day when st...
+  3. [11-damaged-or-lost-shipments.md#1]  score 0.5886
+     # Damaged or Lost Shipments | Field | Value | |---|---| | Document ID | POL-DMG-011 | | Version | 2.0 | | Effective date | 2026-01-01 | | Owner | Logistics | ## 1. On delivery Customers should inspect packages before signing. Visible damage must be noted on the carrier's delivery receipt. Photograph...
+  4. [04-hazardous-goods.md#1]  score 0.5771
+     # Hazardous Goods Policy | Field | Value | |---|---| | Document ID | POL-HAZ-004 | | Version | 2.1 | | Effective date | 2025-11-15 | | Owner | Compliance & Logistics | ## 1. Scope This policy covers products that are classified as dangerous goods when transported, including: - Oil-filled gear motors...
+
+Sending request...
+
+
+Desk:
+Only two carriers are available for international orders: **DHL Express** and **FedEx International**. Freight-forwarder shipments require prior approval from Logistics. [10-international-shipping-and-customs.md#1]
+
+---------------------------------------------
+Usage Summary
+---------------------------------------------
+Model          : GPT-6.2 Sol
+Chunks used    : 4
+Input tokens   : 2208
+Output tokens  : 48
+Latency        : 3.43 seconds
+Estimated cost : $0.004896 USD
+---------------------------------------------
+(venv) PS D:\Work\AI_First_Hackathon\Hackathon_2026\Meridian_Supply_Co> desk ask -m sonnet_5_5 --debug "what are the 3 delivery partners is avaiable for international orders"
+
+Selected model: Claude Sonnet 5.5
+Searching the policy documents...
+
+Retrieved chunks:
+  1. [10-international-shipping-and-customs.md#1]  score 0.6924
+     # International Shipping and Customs | Field | Value | |---|---| | Document ID | POL-INT-010 | | Version | 1.5 | | Effective date | 2025-12-01 | | Owner | Logistics & Compliance | ## 1. Availability International orders are accepted at the Company's discretion and only by DHL Express or FedEx Intern...
+  2. [03-shipping-and-delivery.md#1]  score 0.6894
+     # Shipping and Delivery Policy | Field | Value | |---|---| | Document ID | POL-SHP-003 | | Version | 3.1 | | Effectivedate | 2025-10-01 | | Owner | Logistics | ## 1. Dispatch times Orders confirmed and paid (or approved on credit) before 14:00 local warehouse time ship the same business day when st...
+  3. [11-damaged-or-lost-shipments.md#1]  score 0.5886
+     # Damaged or Lost Shipments | Field | Value | |---|---| | Document ID | POL-DMG-011 | | Version | 2.0 | | Effective date | 2026-01-01 | | Owner | Logistics | ## 1. On delivery Customers should inspect packages before signing. Visible damage must be noted on the carrier's delivery receipt. Photograph...
+  4. [04-hazardous-goods.md#1]  score 0.5771
+     # Hazardous Goods Policy | Field | Value | |---|---| | Document ID | POL-HAZ-004 | | Version | 2.1 | | Effective date | 2025-11-15 | | Owner | Compliance & Logistics | ## 1. Scope This policy covers products that are classified as dangerous goods when transported, including: - Oil-filled gear motors...
+
+Sending request...
+
+
+Desk:
+The documents name two carriers for international orders, not three:
+
+- International orders are accepted only by DHL Express or FedEx International [10-international-shipping-and-customs.md#1].
+- Freight-forwarder shipments are also possible, but only with prior approval from Logistics [10-international-shipping-and-customs.md#1].
+
+The documents don't name any other international delivery partners.
+
+---------------------------------------------
+Usage Summary
+---------------------------------------------
+Model          : Claude Sonnet 5.5
+Chunks used    : 4
+Input tokens   : 3624
+Output tokens  : 506
+Latency        : 5.88 seconds
+Estimated cost : $0.012308 USD
+---------------------------------------------
+(venv) PS D:\Work\AI_First_Hackathon\Hackathon_2026\Meridian_Supply_Co> desk ask -m gpt_6_2 --debug "decribe about the MS-VLV-0210 product"                                   
+
+Selected model: GPT-6.2 Sol
+Searching the policy documents...
+
+Retrieved chunks:
+  1. [01-returns-policy.md#1]  score 0.6107
+     # Returns Policy | Field | Value | |---|---| | Document ID | POL-RET-001 | | Version | 4.0 | | Effective date | 2026-01-01 | | Owner | Customer Operations | ## 1. Purpose This policy sets out when and how customers may return catalog productspurchased from MS (the "Company"). ## 2. Return window Re...
+  2. [05-bulk-pricing.md#1]  score 0.5644
+     # Bulk Pricing and Volume Orders | Field | Value | |---|---| | Document ID | POL-BLK-005 | | Version | 2.0 | | Effective date | 2026-06-01 | | Owner | Sales Operations | ## 1. Overview Volume discounts apply automatically to a single order and are calculated on the catalog unit price. Discounts do n...
+  3. [15-restricted-and-special-order-items.md#1]  score 0.5574
+     # Restricted and Special-Order Items | Field | Value | |---|---| | Document ID | POL-SPC-015 | | Version | 1.2 | | Effective date | 2025-09-01 | | Owner | Product Management | ## 1. Special orders A special order is any item not carried in the standard catalog, including custom lengths, non-standard...
+  4. [02-warranty-policy.md#1]  score 0.5500
+     # Warranty Policy | Field | Value | |---|---| | Document ID | POL-WAR-002 | | Version | 3.2 | | Effective date | 2025-07-01 | | Owner | Quality & Technical Support | ## 1. Coverage The Company warrants that products will be free from defects in materials and workmanship under normal use and correct ...
+
+Sending request...
+
+
+Desk:
+Not in the documents.
+
+---------------------------------------------
+Usage Summary
+---------------------------------------------
+Model          : GPT-6.2 Sol
+Chunks used    : 4
+Input tokens   : 2286
+Output tokens  : 43
+Latency        : 3.17 seconds
+Estimated cost : $0.005002 USD
+---------------------------------------------
+(venv) PS D:\Work\AI_First_Hackathon\Hackathon_2026\Meridian_Supply_Co> desk ask -m gpt_6_2 --debug "decribe about discount while ordering"
+
+Selected model: GPT-6.2 Sol
+Searching the policy documents...
+
+Retrieved chunks:
+  1. [05-bulk-pricing.md#1]  score 0.6635
+     # Bulk Pricing and Volume Orders | Field | Value | |---|---| | Document ID | POL-BLK-005 | | Version | 2.0 | | Effective date | 2026-06-01 | | Owner | Sales Operations | ## 1. Overview Volume discounts apply automatically to a single order and are calculated on the catalog unit price. Discounts do n...
+  2. [15-restricted-and-special-order-items.md#1]  score 0.5808
+     # Restricted and Special-Order Items | Field | Value | |---|---| | Document ID | POL-SPC-015 | | Version | 1.2 | | Effective date | 2025-09-01 | | Owner | Product Management | ## 1. Special orders A special order is any item not carried in the standard catalog, including custom lengths, non-standard...
+  3. [09-backorders-and-lead-times.md#1]  score 0.5702
+     # Backorders and Lead Times | Field | Value | |---|---| | Document ID | POL-BKO-009 | | Version | 1.2 | | Effective date | 2025-09-01 | | Owner | Supply Chain | ## 1. Stock display The catalog shows the on-hand stock for each SKU. A stock figure of 0 means the item is on backorder and may be ordered...
+  4. [07-order-cancellation-and-changes.md#1]  score 0.5685
+     # Order Cancellation and Changes Policy | Field | Value | |---|---| | Document ID | POL-CAN-007 | | Version | 1.4 | | Effective date | 2025-09-01 | | Owner | Customer Operations | ## 1. Order status lifecycle An order moves through these statuses: **Processing**, **Backordered** (if stock is short),...
+
+Sending request...
+
+
+Desk:
+Volume discounts apply automatically to a single order. The discount is based on the order’s merchandise subtotal and is calculated off catalog unit prices. [05-bulk-pricing.md#1]
+
+| Merchandise subtotal | Discount |
+|---|---:|
+| Under $1,000 | 0% [05-bulk-pricing.md#1] |
+| $1,000–$4,999.99 | 5% [05-bulk-pricing.md#1] |
+| $5,000–$14,999.99 | 8% [05-bulk-pricing.md#1] |
+| $15,000 or more | 12% [05-bulk-pricing.md#1] |
+
+- **Extra 3%:** Applies to any order line of 50 or more units of fasteners, fittings, or gaskets and seals. [05-bulk-pricing.md#1]
+- **Exclusions:** Volume discounts cannot be combined with other promotions and do not apply to special-order items or hazardous-goods surcharge lines. [05-bulk-pricing.md#1]
+- **Free standard ground shipping:** Domestic orders qualify when the merchandise subtotal is at least $2,500 after the volume discount. [05-bulk-pricing.md#1]
+- **Other discounts:** Discounts outside the listed tiers require written approval from the Sales Operations Manager and must be recorded on the order before invoicing. [05-bulk-pricing.md#1]
+
+---------------------------------------------
+Usage Summary
+---------------------------------------------
+Model          : GPT-6.2 Sol
+Chunks used    : 4
+Input tokens   : 1976
+Output tokens  : 303
+Latency        : 7.63 seconds
+Estimated cost : $0.006982 USD
+---------------------------------------------
+
 
